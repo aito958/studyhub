@@ -1,0 +1,14 @@
+{
+  "name": "studyhub-desktop",
+  "productName": "StudyHub",
+  "version": "1.0.0",
+  "description": "StudyHub - contenedor de escritorio (Electron + PHP)",
+  "main": "main.js",
+  "private": true,
+  "author": "StudyHub",
+  "license": "UNLICENSED",
+  "devDependencies": {
+    "electron": "45.5.0",
+    "rcedit": "^5.0.2"
+  }
+}

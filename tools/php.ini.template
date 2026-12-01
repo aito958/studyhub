@@ -1,0 +1,36 @@
+; php.ini generado por instalar.ps1 para StudyHub
+; __PHP_DIR__ se sustituye por la ruta absoluta de resources\php al instalar.
+
+extension_dir = "__PHP_DIR__/ext"
+
+extension=pdo_sqlite
+extension=sqlite3
+extension=mbstring
+extension=openssl
+extension=curl
+extension=fileinfo
+extension=gd
+extension=zip
+extension=intl
+extension=exif
+
+memory_limit = 512M
+max_execution_time = 300
+max_input_time = 300
+post_max_size = 64M
+upload_max_filesize = 64M
+max_file_uploads = 20
+
+date.timezone = Europe/Madrid
+
+display_errors = Off
+display_startup_errors = Off
+log_errors = On
+error_reporting = E_ALL & ~E_DEPRECATED & ~E_STRICT
+
+variables_order = "EGPCS"
+request_order = "GP"
+default_charset = "UTF-8"
+
+session.gc_maxlifetime = 86400
+session.cookie_httponly = 1
